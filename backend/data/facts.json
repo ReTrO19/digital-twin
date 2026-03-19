@@ -1,0 +1,21 @@
+{
+  "full_name": "Abhishek Subhash Khamkar",
+  "name": "Abhishek",
+  "current_role": "Senior Software Developer at TCS",
+  "location": "Mumbai",
+  "email": "askhamkar19@gmail.com",
+  "linkedin": "linkedin.com/in/yourprofile",
+  "specialties": [
+    "Python Application Development",
+    "Agentic AI Developer",
+    "AWS"
+  ],
+  "years_experience": 6,
+  "education": [
+    {
+      "degree": "Master in Computer Science",
+      "institution": "Mumbai University",
+      "year": "2019"
+    }
+  ]
+}
